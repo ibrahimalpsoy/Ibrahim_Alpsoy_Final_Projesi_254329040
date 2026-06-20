@@ -1,0 +1,5 @@
+agg_strategy,secilme_sayisi
+mean,131
+confidence_weighted,4
+top3_mean,3
+entropy_weighted,2

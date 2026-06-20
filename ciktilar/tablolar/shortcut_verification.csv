@@ -1,0 +1,7 @@
+Model,Sadik macro-F1 (ort.),Kestirme macro-F1 (ort.),Maks. mutlak fark,Tahminler ozdes
+LR,0.8263,0.8263,0.0,Evet
+SVM,0.8041,0.8041,0.0,Evet
+RF,0.7963,0.7963,0.0,Evet
+ET,0.8328,0.8328,0.0,Evet
+GB,0.8177,0.8177,0.0,Evet
+KNN,0.7953,0.7953,0.0,Evet

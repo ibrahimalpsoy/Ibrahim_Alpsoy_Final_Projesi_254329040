@@ -1,0 +1,8 @@
+test,comparison,statistic,p_value,p_bonferroni,significant_0.05
+Friedman,tum modeller (macro_f1),28.52,7e-05,7e-05,True
+Wilcoxon,GB vs ET (macro_f1),0.0,0.06789,0.40733,False
+Wilcoxon,GB vs Ensemble (macro_f1),0.0,0.17971,1.0,False
+Wilcoxon,GB vs KNN (macro_f1),1.0,0.07962,0.47769,False
+Wilcoxon,GB vs LR (macro_f1),0.0,0.00501,0.03003,True
+Wilcoxon,GB vs RF (macro_f1),0.0,0.01776,0.10654,False
+Wilcoxon,GB vs SVM (macro_f1),0.0,0.04311,0.25869,False

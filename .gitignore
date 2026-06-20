@@ -1,0 +1,17 @@
+# Python sanal ortam ve cache
+.venv/
+__pycache__/
+*.pyc
+*.pyo
+.ipynb_checkpoints/
+
+# Calisma kayitlari (gerekli degil)
+*.log
+ciktilar/run_pid.txt
+
+# Odevde VERILEN ham veriler — yeniden egitim icin bu iki dosyayi koke koyun
+normal_radiomics.csv
+papilodem_radiomics.csv
+
+# Odevde VERILEN odev metni
+Yapay_Zeka_Final_Odevi_Radiomics.docx

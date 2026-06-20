@@ -1,0 +1,16 @@
+{
+  "en_iyi_model": {
+    "model": "GB",
+    "patient_macro_f1": 0.8556
+  },
+  "ensemble_vs_tekli": {
+    "ensemble_macro_f1": 0.8417,
+    "en_iyi_uye_macro_f1": 0.8556,
+    "ensemble_daha_iyi_mi": false
+  },
+  "roc_pr_korelasyon": 0.9695,
+  "sample_vs_patient_macro_f1": {
+    "sample_ort": 0.8061,
+    "patient_ort": 0.8153
+  }
+}

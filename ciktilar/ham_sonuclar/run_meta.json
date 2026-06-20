@@ -1,0 +1,15 @@
+{
+  "n_outer_splits": 20,
+  "n_trials": 50,
+  "models": [
+    "LR",
+    "SVM",
+    "RF",
+    "ET",
+    "GB",
+    "KNN"
+  ],
+  "ensemble": true,
+  "smoke_test": false,
+  "runtime_sec": 3620.4543166160583
+}
